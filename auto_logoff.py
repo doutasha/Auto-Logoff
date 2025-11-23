@@ -20,11 +20,6 @@ def format_seconds(s):
 
 
 def draw_ui(total_seconds, remaining_seconds):
-    cols = 50
-    percent = (total_seconds - remaining_seconds) / total_seconds if total_seconds > 0 else 1
-    filled = int(percent * cols)
-    bar = '[' + '#' * filled + '-' * (cols - filled) + ']'
-
     clear()
     print('╔' + '═' * 60 + '╗')
     print('║' + ' ' * 60 + '║')
@@ -35,7 +30,6 @@ def draw_ui(total_seconds, remaining_seconds):
     print('║' + ' ' * 60 + '║')
     print('║ Tempo restante:'.ljust(20) + format_seconds(remaining_seconds).rjust(40) + '║')
     print('║' + ' ' * 60 + '║')
-    print('║ Progresso:'.ljust(20) + bar.rjust(40) + '║')
     print('║' + ' ' * 60 + '║')
     print('╚' + '═' * 60 + '╝')
     print()

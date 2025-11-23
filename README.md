@@ -22,6 +22,3 @@ Observações
 - O comando de desligamento pode requerer permissões dependendo da política do sistema. Se o desligamento não ocorrer, tente executar o CMD como Administrador.
 - Se não tiver Python instalado, você pode instalar a partir de https://www.python.org/downloads/ .
 
-Melhorias possíveis
-- Adicionar opção para reiniciar em vez de desligar.
-- Gerar um executável standalone (pyinstaller) para usuários sem Python.
